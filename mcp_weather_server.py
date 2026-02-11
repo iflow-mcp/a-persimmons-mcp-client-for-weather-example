@@ -94,6 +94,11 @@ async def query_weather(city: str) -> str:
     return format_weather(data)
 
 
-if __name__ == "__main__":
+def main():
+    """主入口函数，用于命令行启动"""
     # 以标准 stdio 方式运行 MCP 服务器
     mcp.run(transport='stdio')
+
+
+if __name__ == "__main__":
+    main()

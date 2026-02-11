@@ -1,5 +1,5 @@
 [project]
-name = "mcp-ds-client"
+name = "iflow-mcp_a-persimmons-mcp-ds-client"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -8,4 +8,15 @@ dependencies = [
     "httpx>=0.28.1",
     "mcp>=1.6.0",
     "openai>=1.70.0",
+    "python-dotenv>=1.0.0",
 ]
+
+[project.scripts]
+iflow-mcp_a-persimmons-mcp-ds-client = "mcp_weather_server:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["mcp_weather_server"]
